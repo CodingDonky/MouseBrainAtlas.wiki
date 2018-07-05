@@ -1,6 +1,6 @@
 ## Agenda
 * Rewrite the README.md at the top level.
-* Stack processing pipe.
+* Stack processing pipeline.
 
 * Sync between birdstore S3 and Glacier.
 * AWS Role management (kevin)
