@@ -10,5 +10,4 @@
    * Create a table that describes each stack.
    * Volume and 3d rendering.  (Paraview)
    * An all-inclusive directory tree for users.
-   * A directory structure for developers.
 
