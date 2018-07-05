@@ -1,4 +1,11 @@
 ## Agenda
-* Stack processing workflow.
-* Sync between birdnest S3 and Glacier
-* 
+* Rewrite the README.md at the top level.
+* Stack processing pipe.
+
+* Sync between birdstore S3 and Glacier.
+* AWS Role management (kevin)
+* Better file organization.
+   * Create a table that describes each stack.
+   * Volume and 3d rendering.  (Paraview)
+   * An all-inclusive directory tree for users.
+   * A directory structure for developers.
